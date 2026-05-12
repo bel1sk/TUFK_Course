@@ -7,7 +7,6 @@ def main():
     app.setApplicationName("Compiler Project")
     app.setOrganizationName("StudentOrg")
     
-    # Set a fusion style for a generic cross-platform look, or default system style
     app.setStyle("Fusion")
 
     window = CompilerWindow()

@@ -70,6 +70,6 @@ G[‹start›]:
     "Исходный код программы": """
     <h2>Исходный код программы</h2>
     <p>Исходный код проекта доступен в репозитории на GitHub:</p>
-    <p><a href="https://github.com/bel1sk/TUFK_Lab_3">https://github.com/bel1sk/TUFK_Lab_3</a></p>
+    <p><a href="https://github.com/bel1sk/TUFK_Course">https://github.com/bel1sk/TUFK_Course</a></p>
     """
 }
